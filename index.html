@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRAFT I SVERIGE AB - Byggföretag</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- reCAPTCHA v3 -->
+    <script src="https://www.google.com/recaptcha/api.js?render=YOUR_RECAPTCHA_SITE_KEY"></script>
+    <!-- EmailJS -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <img src="ChatGPT Image Dec 17, 2025, 02_36_21 PM.jpg" alt="CRAFT I SVERIGE AB Logo" class="logo">
+            <h1 class="hero-title">CRAFT I SVERIGE AB</h1>
+            <p class="hero-subtitle">Professionella byggtjänster för ditt hem</p>
+            <a href="#kontakt" class="cta-button">Kontakta oss</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <div class="container">
+            <h2 class="section-title">Våra Tjänster</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔨</div>
+                    <h3>Rivning</h3>
+                    <p>Professionell rivning av alla typer av byggnader och strukturer. Vi hanterar både små och stora rivningsprojekt med säkerhet och effektivitet.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Håltagning</h3>
+                    <p>Precist håltagning för el, vatten, ventilation och andra installationer. Vi använder modern utrustning för minimal påverkan på din fastighet.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏗️</div>
+                    <h3>Bygg</h3>
+                    <p>Kompletta byggprojekt från grunden eller renoveringar. Vi levererar högkvalitativa lösningar med fokus på hållbarhet och funktionalitet.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚿</div>
+                    <h3>Badrum</h3>
+                    <p>Design och renovering av badrum. Från planering till färdigställande skapar vi moderna och funktionella badrum som passar dina behov.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2 class="section-title">Om Oss</h2>
+            <p class="about-text">
+                CRAFT I SVERIGE AB är ett erfaret byggföretag med fokus på kvalitet, professionalism och kundnöjdhet. 
+                Vi kombinerar traditionellt hantverk med moderna tekniker för att leverera exceptionella resultat. 
+                Oavsett om det gäller rivning, håltagning, bygg eller badrumsrenovering, kan du lita på oss för att 
+                genomföra ditt projekt med precision och omsorg.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontakt" class="contact">
+        <div class="container">
+            <h2 class="section-title">Kontakta Oss</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>Vill du diskutera ditt projekt eller få en kostnadsfri offert?</p>
+                    <p>Kontakta oss idag så hjälper vi dig vidare!</p>
+                </div>
+                <form id="contact-form" class="contact-form">
+                    <div id="form-message" class="form-message"></div>
+                    <input type="text" id="name" name="name" placeholder="Namn" required>
+                    <input type="email" id="email" name="email" placeholder="E-post" required>
+                    <input type="tel" id="phone" name="phone" placeholder="Telefon">
+                    <textarea id="message" name="message" placeholder="Meddelande" rows="5" required></textarea>
+                    <button type="submit" class="submit-button" id="submit-btn">
+                        <span id="submit-text">Skicka meddelande</span>
+                        <span id="submit-loader" class="loader" style="display: none;"></span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 CRAFT I SVERIGE AB. Alla rättigheter förbehållna.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
